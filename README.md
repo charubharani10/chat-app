@@ -51,8 +51,8 @@ Before you begin, ensure you have:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/iwayrajan/bo-app.git
-cd bo-app
+git clone https://github.com/charubharani10/chat-app.git
+cd chat-app
 ```
 
 ### 2. Install Dependencies
@@ -118,7 +118,7 @@ The application will be available at:
 ## 📁 Project Structure
 
 ```
-bo-app/
+chat-app/
 ├── client/                      # React frontend
 │   ├── src/
 │   │   ├── components/         # React components
