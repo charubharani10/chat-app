@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+} 
+
+.sender input {
+    position: absolute;
+    right: -1.25rem;
+    top: 50%;
+    transform: translate(0, -50%);
+}
+
+.receiver input {
+    position: absolute;
+    left: -1.25rem;
+    top: 50%;
+    transform: translate(0, -50%);
+}
+
+button.replymsg {
+    right: 0.25rem;
+    bottom: 0.25rem;
+    color: rgba(0, 0, 0, 0.5);
+}
